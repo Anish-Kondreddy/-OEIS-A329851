@@ -13,8 +13,8 @@ extensions, not yet accepted by OEIS.
 - `solver.py`: exact solver, individual or all indices, optional core histograms.
 - `validate.py`: four validation checks, with the reference data embedded.
 - `results.csv`: exact outputs from the validation run.
-- `oeis/b329851.txt`: complete A329851 indexed table (n=0..19).
-- `oeis/data.txt`: suggested visible OEIS Data field (n=0..18).
+- `b329851.txt`: complete A329851 indexed table (n=0..19).
+- `data.txt`: suggested visible OEIS Data field (n=0..18).
 
 ## Run
 
