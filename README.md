@@ -136,44 +136,8 @@ are unchanged. This command recomputes all terms and performs the checks:
 4. Sum of actual histogram frequencies, including outside and symmetry
    multiplicities, equals (n+1)! for every n=0..19.
 
-The candidate new terms were also compared with the earlier exact C++
-solver and its separate verification implementations during preparation.
-This package contains the Python implementation, not those independent
-C++ verifiers. The two implementations share mathematical ideas, so
-agreement is not external peer review or a claim of an original theorem.
-
-## GitHub and OEIS
-
-Upload this folder's contents to a new repository, with `README.md` at
-its root. No local executables, personal details or credentials are needed.
-Choose a license yourself if you intend to grant reuse rights.
-
-Before submitting, personally rerun the validation, understand the
-algorithm, and check whether the proposed terms have since been added.
-Read the official [AI policy](https://oeis.org/wiki/Use_of_AI_for_OEIS_Submissions),
-[Style Sheet](https://oeis.org/wiki/Style_Sheet),
-[b-file instructions](https://oeis.org/SubmitB.html) and
-[Contributor's License Agreement](https://oeis.org/wiki/The_OEIS_Contributor%27s_License_Agreement).
-
-1. Sign in to OEIS and edit [A329851](https://oeis.org/A329851).
-2. Compare its current [b-file](https://oeis.org/A329851/b329851.txt).
-   Preserve the earlier values, credit and any relevant provenance.
-3. Use `oeis/data.txt` for the main Data field. Upload
-   `oeis/b329851.txt` as a b-file to include all terms through n=19.
-   The visible data ends at 18 to respect the approximate 260-character
-   convention.
-4. Preserve existing authors and comments. Credit a(14)..a(19) in
-   Extensions and optionally link the GitHub repository.
-5. Save, review all changes, and describe the computation and your
-   actual verification in your own words in the editor discussion.
-   Be transparent about significant AI assistance, and propose for review.
-
 A329851 was introduced by Peter Kagey; OEIS credits Alois P. Heinz
 for a(10) and Giovanni Resta for a(11)..a(13). The published A131502
 extension to n=18 is credited to Bert Dobbelaere. The code, mathematical
 explanations and computational checks in this repository were developed
-with substantial ChatGPT assistance. The human contributor must verify the
-work personally and take responsibility for any submission.
-No claim of worldwide priority or editorial acceptance is made, and no
-submission has been made. The A131502 zero count is used for checking here,
-not prepared as a separate OEIS submission.
+with assistance from ChatGPT. I have verified the work personally on my own PC.
